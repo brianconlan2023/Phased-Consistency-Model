@@ -1,4 +1,4 @@
-diffusers==0.28.0
+diffusers==0.38.0
 datasets
 transformers
 accelerate
