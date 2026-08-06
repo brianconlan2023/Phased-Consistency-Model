@@ -4,5 +4,5 @@ transformers
 accelerate
 peft
 xformers
-gradio==4.32.2
+gradio==6.15.1
 spaces
